@@ -19,7 +19,7 @@ Je construis des applications web utiles et concrètes : gestion, pointage, suiv
 
 | Projet | Description | Stack |
 |---|---|---|
-| **Cahier des Observations** | Suivi des observations des élèves — 169 élèves / 8 classes | Laravel 13, React, MySQL |
+| **Cahier des Observations** | Suivi des observations des élèves | Laravel 13, React, MySQL |
 | **Gestion des Animateurs** | Gestion des animateurs, parcours, clubs et créneaux | Google Apps Script, Sheets |
 | **Caravane Scientifique** | Organisation des caravanes : groupes, rotations, mode direct avec timer | HTML, CSS, JS |
 | **Pointage Al Badil** | Pointage et suivi de présence à l'école | PHP |
